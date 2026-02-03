@@ -10,10 +10,6 @@ from torch.utils.data import DataLoader
 
 class Net(nn.Module):
     def __init__(self, num_classes):
-        super(Net, self).__init__()
-
-class Net(nn.Module):
-    def __init__(self, num_classes):
         super().__init__()
         self.features_extractor = nn.Sequential(
             nn.Conv2d(3, 32, kernel_size=3, padding=1),
@@ -66,6 +62,7 @@ with torch.no_grad():
         metric_f1(predicted, labels)
 recall = metric_recall.compute()
 f1 = metric_f1.compute()
+
 
 
 
